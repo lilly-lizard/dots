@@ -86,7 +86,7 @@
   },
   "workbench.secondarySideBar.defaultVisibility": "hidden",
   "chat.disableAIFeatures": true,
-  "workbench.colorTheme": "Greyout",
+  "workbench.colorTheme": "Dark Modern",
   "terminal.integrated.fontSize": 12,
 
   //"files.associations": {

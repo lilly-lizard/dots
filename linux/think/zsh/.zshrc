@@ -85,6 +85,7 @@ alias diff='diff --color=auto'
 alias paru='paru --color always --sudo doas'
 alias btm='btm --process_memory_as_value'
 alias vim='VIMINIT="source ~/.config/vim/.vimrc" vim'
+alias icat="kitten icat"
 function ranger() { command ranger --choosedir=$HOME/.config/ranger/.rangerdir "$@"; cd "$(cat $HOME/.config/ranger/.rangerdir)"; } #echo -e "\x1b[?12;25h";
 source /home/david/.config/lf/lfcd.sh
 

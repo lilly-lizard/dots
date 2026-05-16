@@ -7,12 +7,16 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "minimap": {
+    "display_in": "all_editors",
+    "show": "auto"
+  },
   "debugger": {
     "dock": "left"
   },
   "disable_ai": true,
   "icon_theme": {
-    "mode": "light",
+    "mode": "dark",
     "light": "Colored Zed Icons Theme Light",
     "dark": "Colored Zed Icons Theme Light"
   },
@@ -40,8 +44,8 @@
   "ui_font_size": 15.0,
   "buffer_font_size": 13.0,
   "theme": {
-    "mode": "light",
+    "mode": "dark",
     "light": "Greyout",
-    "dark": "One Dark"
+    "dark": "VSCode Dark Modern"
   }
 }

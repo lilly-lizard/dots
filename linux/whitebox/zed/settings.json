@@ -7,7 +7,15 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "icon_theme": "Colored Zed Icons Theme Light",
+  "debugger": {
+    "dock": "left"
+  },
+  "disable_ai": true,
+  "icon_theme": {
+    "mode": "light",
+    "light": "Colored Zed Icons Theme Light",
+    "dark": "Colored Zed Icons Theme Light"
+  },
   "cli_default_open_behavior": "existing_window",
   "session": {
     "trust_all_worktrees": true
@@ -16,10 +24,10 @@
     "dock": "left"
   },
   "outline_panel": {
-    "dock": "left"
+    "dock": "right"
   },
   "collaboration_panel": {
-    "dock": "left"
+    "dock": "right"
   },
   "agent": {
     "dock": "right",
@@ -34,6 +42,6 @@
   "theme": {
     "mode": "light",
     "light": "Greyout",
-    "dark": "VSCode Dark Modern"
+    "dark": "One Dark"
   }
 }

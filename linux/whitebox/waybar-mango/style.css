@@ -126,7 +126,7 @@ tooltip label {
 	transition: none;
 }
 #tags button.focused {
-	background: linear-gradient(alpha(@color9, 0.5) 0%, alpha(@color9, 0.45) 15%, alpha(@color9, 0.35) 50%, alpha(@color9, 0.25) 85%, alpha(@color9, 0.2) 100%);
+	background: linear-gradient(alpha(@color9, 0.5) 0%, alpha(@color9, 0.4) 25%, alpha(@color9, 0.3) 75%, alpha(@color9, 0.2) 100%);
 	font-weight: bold;
 	transition: none;
 }

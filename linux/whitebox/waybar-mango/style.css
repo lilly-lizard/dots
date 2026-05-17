@@ -19,8 +19,8 @@
 
 window#waybar {
 	color: @foreground;
-    padding-top: 3px;
-    padding-bottom: 3px;
+	padding-top: 3px;
+	padding-bottom: 3px;
 }
 window#waybar.hidden {
 	opacity: 0.2;
@@ -39,26 +39,26 @@ window#waybar.hidden {
 
 #custom-r-arr-1,
 #custom-l-arr-1 {
-    color: @background;
-    background: @color1;
+	color: @background;
+	background: @color1;
 	font-size: 20px;
 }
 #custom-r-arr-2,
 #custom-l-arr-2 {
-    color: @color1;
-    background: @color5;
+	color: @color1;
+	background: @color5;
 	font-size: 20px;
 }
 #custom-r-arr-3,
 #custom-l-arr-3 {
-    color: @color5;
-    background: transparent;
+	color: @color5;
+	background: transparent;
 	font-size: 20px;
 }
 #custom-r-arr-4,
 #custom-l-arr-4 {
-    color: transparent;
-    background: transparent;
+	color: transparent;
+	background: transparent;
 	font-size: 20px;
 }
 
@@ -91,9 +91,12 @@ window#waybar.hidden {
 #custom-power:hover,
 #tags button:hover {
 	color: @background;
+	/*
 	border-top: 1px solid shade(@color1, 1.6);
 	background: linear-gradient(shade(@color1, 1.4) 0%, shade(@color1, 1.15) 15%, shade(@color1, 1.0) 85%, shade(@color1, 0.6) 100%);
 	border-bottom: 1px solid shade(@color1, 0.2);
+	*/
+	background: linear-gradient(shade(@color1, 1.3) 0%, shade(@color1, 1.3) 10%, shade(@color1, 1.1) 11%, shade(@color1, 1.1) 89%, shade(@color1, 0.85) 90%, shade(@color1, 0.85) 100%);
 	transition-duration: .25s;
 }
 
@@ -126,15 +129,19 @@ tooltip label {
 	transition: none;
 }
 #tags button.focused {
-	background: linear-gradient(alpha(@color9, 0.5) 0%, alpha(@color9, 0.4) 25%, alpha(@color9, 0.3) 75%, alpha(@color9, 0.2) 100%);
+	/*background: linear-gradient(alpha(@color9, 0.5) 0%, alpha(@color9, 0.4) 25%, alpha(@color9, 0.3) 75%, alpha(@color9, 0.2) 100%);*/
+	background: linear-gradient(alpha(@color9, 0.4) 0%, alpha(@color9, 0.4) 10%, alpha(@color9, 0.3) 11%, alpha(@color9, 0.3) 89%, alpha(@color9, 0.2) 90%, alpha(@color9, 0.2) 100%);
 	font-weight: bold;
 	transition: none;
 }
 #tags button.output.focused {
 	color: alpha(@background, 0.8);
+	/*
 	border-top: 1px solid shade(@color5, 1.3);
 	background: linear-gradient(shade(@color5, 1.15) 0%, shade(@color5, 1.0) 15%, shade(@color5, 0.8) 85%, shade(@color5, 0.5) 100%);
 	border-bottom: 1px solid shade(@color5, 0.2);
+	*/
+	background: linear-gradient(shade(@color5, 1.1) 0%, shade(@color5, 1.1) 10%, shade(@color5, 0.9) 11%, shade(@color5, 0.9) 89%, shade(@color5, 0.65) 90%, shade(@color5, 0.65) 100%);
 	transition: none;
 }
 #tags button.focused:hover {

@@ -7,8 +7,8 @@ if [[ -z $(pidof ulauncher) ]]; then
         ulauncher --hide-window &> /tmp/ulauncher.log &
 fi
 
-if [[ -z $(pidof mpd-mpris) ]]; then
-        mpd-mpris &> /tmp/mpd-mpris.log &
+if [[ -z $(pidof mpDris2) ]]; then
+        mpDris2 &> /tmp/mpDris2.log &
 fi
 
 # notification daemon

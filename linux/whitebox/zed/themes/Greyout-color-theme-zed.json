@@ -138,6 +138,7 @@
             "color": "#4F0A7B"
           }
         },
+        "terminal.background": "#d4d4d4",
         "terminal.ansi.black": "#000000",
         "terminal.ansi.bright_black": "#666666",
         "terminal.ansi.red": "#cd3131",

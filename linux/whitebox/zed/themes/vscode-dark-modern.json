@@ -261,6 +261,11 @@
             "font_style": null,
             "font_weight": 700
           },
+          "enum": {
+            "color": "#569CD6",
+            "font_style": null,
+            "font_weight": null
+          },
           "function": {
             "color": "#DCDCAA",
             "background_color": null,
@@ -307,7 +312,7 @@
             "font_weight": null
           },
           "link_uri": {
-            "color": "#56b9cfff",
+            "color": "#5f9fc7ff",
             "font_style": "italic",
             "font_weight": null
           },
@@ -369,7 +374,7 @@
             "font_weight": null
           },
           "punctuation.list_marker": {
-            "color": "#CCCCCC",
+            "color": "#569CD6",
             "background_color": null,
             "font_style": null,
             "font_weight": null
@@ -457,6 +462,21 @@
           "variable.special": {
             "color": "#569CD6",
             "background_color": null,
+            "font_style": null,
+            "font_weight": null
+          },
+          "variant": {
+            "color": "#73ade9ff",
+            "font_style": null,
+            "font_weight": null
+          },
+          "diff.plus": {
+            "color": "#98c379ff",
+            "font_style": null,
+            "font_weight": null
+          },
+          "diff.minus": {
+            "color": "#e06c75ff",
             "font_style": null,
             "font_weight": null
           }

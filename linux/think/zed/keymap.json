@@ -1,0 +1,176 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+	{
+		"context": "Workspace",
+		"bindings": {
+			// "shift shift": "file_finder::Toggle"
+		},
+	},
+	{
+		"context": "Editor && vim_mode == insert",
+		"bindings": {
+			// "j k": "vim::NormalBefore"
+		},
+	},
+	{
+		"context": "OutlinePanel && not_editing",
+		"unbind": {
+			"ctrl-alt-c": "workspace::CopyPath",
+		},
+	},
+	{
+		"context": "ProjectPanel",
+		"unbind": {
+			"ctrl-alt-c": "workspace::CopyPath",
+		},
+	},
+	{
+		"context": "VariableList",
+		"unbind": {
+			"ctrl-alt-c": "variable_list::CopyVariableName",
+		},
+	},
+	{
+		"context": "AgentPanel",
+		"unbind": {
+			"ctrl-alt-c": "agent::OpenSettings",
+		},
+	},
+	{
+		"bindings": {
+			"ctrl-alt-c": "workspace::OpenInTerminal",
+		},
+	},
+	{
+		"context": "Workspace",
+		"bindings": {
+			"ctrl-alt-b": "outline_panel::ToggleFocus",
+		},
+	},
+	{
+		"context": "Workspace",
+		"unbind": {
+			"ctrl-shift-b": "outline_panel::ToggleFocus",
+		},
+	},
+	{
+		"context": "Workspace",
+		"bindings": {
+			"ctrl-shift-b": "workspace::ToggleRightDock",
+		},
+	},
+	{
+		"context": "Workspace",
+		"unbind": {
+			"ctrl-alt-b": "workspace::ToggleRightDock",
+		},
+	},
+	{
+		"context": "Editor && mode == full",
+		"bindings": {
+			"alt-z": "editor::ToggleSoftWrap",
+		},
+	},
+	{
+		"context": "Editor && mode == full",
+		"unbind": {
+			"ctrl-k z": "editor::ToggleSoftWrap",
+		},
+	},
+	{
+		"context": "AcpThread > Editor && use_modifier_to_send",
+		"unbind": {
+			"ctrl-enter": "agent::Chat",
+		},
+	},
+	{
+		"context": "AcpThread > Editor",
+		"unbind": {
+			"ctrl-enter": "agent::ChatWithFollow",
+		},
+	},
+	{
+		"context": "!AcpThread > Editor && mode == full",
+		"unbind": {
+			"ctrl-enter": "assistant::InlineAssist",
+		},
+	},
+	{
+		"context": "Terminal",
+		"unbind": {
+			"ctrl-enter": "assistant::InlineAssist",
+		},
+	},
+	{
+		"bindings": {
+			"ctrl-k ctrl-i": "icon_theme_selector::Toggle",
+		},
+	},
+	{
+		"context": "AcpThread",
+		"bindings": {
+			"alt-left": "pane::GoBack",
+		},
+	},
+	{
+		"context": "AcpThread",
+		"unbind": {
+			"ctrl--": "pane::GoBack",
+		},
+	},
+	{
+		"context": "Pane",
+		"bindings": {
+			"alt-left": "pane::GoBack",
+		},
+	},
+	{
+		"context": "Pane",
+		"unbind": {
+			"ctrl-alt--": "pane::GoBack",
+		},
+	},
+	{
+		"context": "Pane",
+		"bindings": {
+			"alt-right": "pane::GoForward",
+		},
+	},
+	{
+		"context": "Pane",
+		"unbind": {
+			"ctrl-alt-_": "pane::GoForward",
+		},
+	},
+	{
+		"context": "Workspace",
+		"unbind": {
+			"ctrl-w": "workspace::CloseActiveDock",
+		},
+	},
+	{
+		// conflicts with newline below
+		"context": "Editor && jupyter",
+		"unbind": {
+			"ctrl-shift-enter": "repl::Run",
+		},
+	},
+ {
+  "context": "Editor",
+  "bindings": {
+   "ctrl-k ctrl-f": "editor::ToggleFoldAll"
+  }
+ },
+ {
+  "context": "BufferSearchBar",
+  "unbind": {
+   "ctrl-shift-enter": "editor::ToggleFoldAll"
+  }
+ }
+]

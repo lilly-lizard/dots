@@ -14,6 +14,7 @@ cp ~/.config/nvim/colors/* nvim/colors/
 cp -r ~/.config/river/ .
 cp -r ~/.config/mango/ .
 cp ~/.config/zed/settings.json ./zed
+cp ~/.config/zed/keymap.json ./zed
 cp -r ~/.config/zed/themes ./zed
 
 cp ~/Documents/bin/apt-autoremove.sh scripts/

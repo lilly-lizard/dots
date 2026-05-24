@@ -17,6 +17,10 @@ cp -r ~/.config/waybar-hypr ./
 cp -r ~/.config/waybar-river ./
 cp -r ~/.config/waybar-mango ./
 
+cp ~/.config/zed/settings.json ./zed    
+cp ~/.config/zed/keymap.json ./zed    
+cp -r ~/.config/zed/themes ./zed
+
 cp -r ~/.config/fontconfig ./
 cp -r ~/.config/lf ./
 cp -r ~/.config/swaylock ./

@@ -96,7 +96,7 @@ window#waybar.hidden {
 	background: linear-gradient(shade(@color1, 1.4) 0%, shade(@color1, 1.15) 15%, shade(@color1, 1.0) 85%, shade(@color1, 0.6) 100%);
 	border-bottom: 1px solid shade(@color1, 0.2);
 	*/
-	background: linear-gradient(shade(@color1, 1.3) 0%, shade(@color1, 1.3) 10%, shade(@color1, 1.1) 11%, shade(@color1, 1.1) 89%, shade(@color1, 0.85) 90%, shade(@color1, 0.85) 100%);
+	background: linear-gradient(shade(@color1, 1.3) 0%, shade(@color1, 1.3) 10%, shade(@color1, 1.1) 11%, shade(@color1, 1.1) 89%, shade(@color1, 0.8) 90%, shade(@color1, 0.8) 100%);
 	transition-duration: .25s;
 }
 
@@ -130,7 +130,7 @@ tooltip label {
 }
 #tags button.focused {
 	/*background: linear-gradient(alpha(@color9, 0.5) 0%, alpha(@color9, 0.4) 25%, alpha(@color9, 0.3) 75%, alpha(@color9, 0.2) 100%);*/
-	background: linear-gradient(alpha(@color9, 0.4) 0%, alpha(@color9, 0.4) 10%, alpha(@color9, 0.3) 11%, alpha(@color9, 0.3) 89%, alpha(@color9, 0.2) 90%, alpha(@color9, 0.2) 100%);
+	background: linear-gradient(alpha(@color9, 0.4) 0%, alpha(@color9, 0.4) 10%, alpha(@color9, 0.3) 11%, alpha(@color9, 0.3) 89%, alpha(@color9, 0.15) 90%, alpha(@color9, 0.15) 100%);
 	font-weight: bold;
 	transition: none;
 }

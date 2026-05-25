@@ -7,6 +7,11 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "languages": {
+    "GLSL": {
+      "format_on_save": "off"
+    }
+  },
   "sticky_scroll": {
     "enabled": true
   },
@@ -18,7 +23,7 @@
     "show": "auto"
   },
   "debugger": {
-    "dock": "left"
+    "dock": "bottom"
   },
   "disable_ai": true,
   "icon_theme": {
@@ -31,9 +36,11 @@
     "trust_all_worktrees": true
   },
   "project_panel": {
+    "git_status": true,
     "dock": "left"
   },
   "outline_panel": {
+    "git_status": true,
     "dock": "right"
   },
   "collaboration_panel": {
@@ -50,8 +57,8 @@
   "ui_font_size": 15.0,
   "buffer_font_size": 13.0,
   "theme": {
-    "mode": "dark",
-    "light": "Greyout",
+    "mode": "light",
+    "light": "Gruvbox Light Hard",
     "dark": "VSCode Dark Modern"
   }
 }

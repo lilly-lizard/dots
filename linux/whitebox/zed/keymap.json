@@ -1,0 +1,134 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      // "shift shift": "file_finder::Toggle"
+    },
+  },
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      // "j k": "vim::NormalBefore"
+    },
+  },
+  {
+    "bindings": {
+      "ctrl-k ctrl-i": "icon_theme_selector::Toggle",
+    },
+  },
+  {
+    "context": "Pane",
+    "bindings": {
+      "alt-left": "pane::GoBack",
+    },
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "ctrl-alt--": "pane::GoBack",
+    },
+  },
+  {
+    "context": "Pane",
+    "bindings": {
+      "alt-right": "pane::GoForward",
+    },
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "ctrl-alt-_": "pane::GoForward",
+    },
+  },
+  {
+    "bindings": {
+      "ctrl-k ctrl-g": "git_graph::Open",
+    },
+  },
+  {
+    "context": "AcpThread > Editor && use_modifier_to_send",
+    "unbind": {
+      "ctrl-enter": "agent::Chat",
+    },
+  },
+  {
+    "context": "AcpThread > Editor",
+    "unbind": {
+      "ctrl-enter": "agent::ChatWithFollow",
+    },
+  },
+  {
+    "context": "AcpThread > Editor && !use_modifier_to_send",
+    "unbind": {
+      "enter": "agent::Chat",
+    },
+  },
+  {
+    "context": "Terminal",
+    "unbind": {
+      "ctrl-enter": "assistant::InlineAssist",
+    },
+  },
+  {
+    "context": "!AcpThread > Editor && mode == full",
+    "unbind": {
+      "ctrl-enter": "assistant::InlineAssist",
+    },
+  },
+  {
+    "context": "AcpThread > Editor",
+    "unbind": {
+      "ctrl-shift-enter": "agent::SendImmediately",
+    },
+  },
+  {
+    "context": "AgentPanel",
+    "unbind": {
+      "ctrl-shift-enter": "agent::ContinueThread",
+    },
+  },
+  {
+    "context": "Editor && jupyter",
+    "unbind": {
+      "ctrl-shift-enter": "repl::Run",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "ctrl-w": "workspace::CloseActiveDock",
+    },
+  },
+  {
+    "bindings": {
+      "f10": "debugger::StepOver",
+    },
+  },
+  {
+    "unbind": {
+      "f7": "debugger::StepOver",
+    },
+  },
+  {
+    "unbind": {
+      "f11": "zed::ToggleFullScreen",
+    },
+  },
+  {
+    "bindings": {
+      "f11": "debugger::StepInto",
+    },
+  },
+  {
+    "unbind": {
+      "ctrl-f11": "debugger::StepInto",
+    },
+  },
+]

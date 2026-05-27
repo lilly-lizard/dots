@@ -25,7 +25,7 @@
     "dock": "left"
   },
   "icon_theme": {
-    "mode": "dark",
+    "mode": "light",
     "light": "Zed (Default)",
     "dark": "Colored Zed Icons Theme Light"
   },
@@ -58,8 +58,8 @@
   "ui_font_size": 14.0,
   "buffer_font_size": 13.0,
   "theme": {
-    "mode": "dark",
-    "light": "Greyout",
-    "dark": "Gruvbox Dark Hard",
+    "mode": "light",
+    "light": "Gruvbox Light Hard",
+    "dark": "VSCode Dark Modern",
   },
 }

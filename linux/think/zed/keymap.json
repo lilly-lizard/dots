@@ -172,5 +172,21 @@
   "unbind": {
    "ctrl-shift-enter": "editor::ToggleFoldAll"
   }
+ },
+ {
+  "bindings": {
+   "ctrl-k ctrl-g": "git_graph::Open"
+  }
+ },
+ {
+  "context": "Pane || Workspace",
+  "bindings": {
+   "ctrl-w": [
+    "pane::CloseActiveItem",
+    {
+     "close_pinned": false
+    }
+   ]
+  }
  }
 ]

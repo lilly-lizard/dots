@@ -7,59 +7,62 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "agent": {
-    "sidebar_side": "right",
-    "dock": "right",
-    "favorite_models": [],
-    "model_parameters": []
-  },
-  "debugger": {
-    "dock": "left"
-  },
-  "git_panel": {
-    "dock": "left"
-  },
-  "cli_default_open_behavior": "existing_window",
-  "ui_font_family": ".ZedSans",
-  "project_panel": {
-    "dock": "left"
-  },
-  "icon_theme": {
-    "mode": "light",
-    "light": "Zed (Default)",
-    "dark": "Colored Zed Icons Theme Light"
-  },
-  "session": {
-    "trust_all_worktrees": true
-  },
-  "terminal": {
-    "font_size": 12.0,
-    "font_family": "Fira Mono",
-    "font_fallbacks": [
-      "Iosevka SS18",
-      "monospace"
-    ]
-  },
-  "base_keymap": "VSCode",
-  "seed_search_query_from_cursor": "selection",
-  "sticky_scroll": {
-    "enabled": true
-  },
-  "minimap": {
-    "max_width_columns": 80,
-    "show": "never"
-  },
-  "buffer_font_fallbacks": [
-    "Symbols Nerd Font Mono",
-    "monospace"
-  ],
-  "buffer_font_family": "Fira Mono",
-  "hard_tabs": true,
-  "ui_font_size": 14.0,
-  "buffer_font_size": 13.0,
-  "theme": {
-    "mode": "light",
-    "light": "Gruvbox Light Hard",
-    "dark": "VSCode Dark Modern",
-  },
+	"inlay_hints": {
+		"enabled": false,
+	},
+	"agent": {
+		"sidebar_side": "right",
+		"dock": "right",
+		"favorite_models": [],
+		"model_parameters": [],
+	},
+	"debugger": {
+		"dock": "left",
+	},
+	"git_panel": {
+		"dock": "left",
+	},
+	"cli_default_open_behavior": "existing_window",
+	"ui_font_family": ".ZedSans",
+	"project_panel": {
+		"dock": "left",
+	},
+	"icon_theme": {
+		"mode": "light",
+		"light": "Zed (Default)",
+		"dark": "Colored Zed Icons Theme Light",
+	},
+	"session": {
+		"trust_all_worktrees": true,
+	},
+	"terminal": {
+		"font_size": 12.0,
+		"font_family": "Fira Mono",
+		"font_fallbacks": ["Iosevka SS18", "monospace"],
+	},
+	"base_keymap": "VSCode",
+	"seed_search_query_from_cursor": "selection",
+	"sticky_scroll": {
+		"enabled": true,
+	},
+	"minimap": {
+		"max_width_columns": 80,
+		"show": "never",
+	},
+	"buffer_font_fallbacks": ["Symbols Nerd Font Mono", "monospace"],
+	"buffer_font_family": "Fira Mono",
+	"hard_tabs": true,
+	"format_on_save": "off",
+	"languages": {
+		"GLSL": {
+			"format_on_save": "off",
+		},
+	},
+	"ui_font_size": 14.0,
+	"buffer_font_size": 13.0,
+	"theme": {
+		"mode": "light",
+		"light": "Gruvbox Light",
+		"dark": "Tokyo Night",
+	},
 }

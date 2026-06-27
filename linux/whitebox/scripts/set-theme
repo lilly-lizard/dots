@@ -54,7 +54,8 @@ elif [ "$THEME" = "bush" ]; then
 	#CURSOR_THEME="Oxygen-13-Green-Emerald"
 	CURSOR_THEME="Oxygen-19-Pink-Blossom"
 	ln -fs ~/.config/theme-colors/forest.css ~/.config/waybar/theme-colors.css
-	FOCUSED_COLOR=0xb46b18ff
+	#FOCUSED_COLOR=0xb46b18ff
+	FOCUSED_COLOR=0x60be19ff
 elif [ "$THEME" = "ice" ]; then
 	export BG_IMG=~/Pictures/bg/guillaume-bourdages-m8q2I_jPYzI-unsplash.jpg
 	#export BG_IMG=~/Pictures/bg/snow.jpg

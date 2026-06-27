@@ -89,12 +89,6 @@
     },
   },
   {
-    "context": "AgentPanel",
-    "unbind": {
-      "ctrl-shift-enter": "agent::ContinueThread",
-    },
-  },
-  {
     "context": "Editor && jupyter",
     "unbind": {
       "ctrl-shift-enter": "repl::Run",
@@ -131,4 +125,26 @@
       "ctrl-f11": "debugger::StepInto",
     },
   },
+  {
+    "unbind": {
+      "ctrl-p": "menu::SelectPrevious",
+    },
+  },
+  {
+    "context": "Workspace || ProjectPanel",
+    "bindings": {
+      "ctrl-p": "file_finder::Toggle",
+    },
+  },
+  {
+    "context": "Pane || Workspace",
+    "bindings": {
+      "ctrl-w": [
+        "pane::CloseActiveItem",
+        {
+          "close_pinned": false
+        }
+      ]
+    }
+  }
 ]

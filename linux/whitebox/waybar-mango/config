@@ -66,7 +66,7 @@
 		"tooltip": false,
 		"scroll-step": 2,
 		"format": "{icon} {volume}%",
-		"format-muted": " {volume}%",
+		"format-muted": " {volume}%",
 		"on-click":"pactl set-sink-mute @DEFAULT_SINK@ toggle",
 		"format-icons": {
 			"default": ["", "", ""]

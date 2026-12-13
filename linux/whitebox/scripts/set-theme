@@ -143,6 +143,6 @@ fi
 if pgrep -x "mango" > /dev/null; then
 	sed -i "/focuscolor/c\focuscolor=$FOCUSED_COLOR" ~/.config/mango/config.conf
 	sed -i "/bordercolor/c\bordercolor=$UNFOCUSED_COLOR" ~/.config/mango/config.conf
-	mmsg -d reload_config
+	mmsg dispatch reload_config
 fi
 

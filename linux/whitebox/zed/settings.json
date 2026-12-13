@@ -64,6 +64,6 @@
   "theme": {
     "mode": "light",
     "light": "Gruvbox Light Hard",
-    "dark": "Gruvbox Dark",
+    "dark": "Gruvbox Dark Hard",
   },
 }

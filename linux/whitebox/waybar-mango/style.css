@@ -27,7 +27,6 @@ window#waybar.hidden {
 }
 
 .module {
-	background: @background;
 }
 .modules-left {
 }
@@ -71,14 +70,17 @@ window#waybar.hidden {
 #clock,
 #custom-power {
 	color: @foreground;
+	background: @background;
 	padding: 0px 11px 0px 11px;
 }
 
 #mpris.paused {
 	color: @muted-color;
+	background: @background;
 }
 #pulseaudio.muted {
 	color: @muted-color;
+	background: @background;
 }
 
 #mpris:hover,
@@ -89,7 +91,7 @@ window#waybar.hidden {
 #custom-ddc_brightness_secondary:hover,
 #clock:hover,
 #custom-power:hover,
-#tags button:hover {
+#workspaces button:hover {
 	color: @background;
 	/*
 	border-top: 1px solid shade(@color1, 1.6);
@@ -117,24 +119,25 @@ tooltip label {
 	border: 2px solid alpha(lighter(@main-color), 0.5);
 }
 
-#tags button {
-	padding-top: 3px;
-	padding-bottom: 3px;
-	color: @muted-color;
-	animation: gradient_f 20s ease-in infinite;
-}
-#tags button.occupied {
+#workspaces button {
 	color: @foreground;
 	font-weight: bold;
-	transition: none;
+	background: @background;
+	padding-top: 3px;
+	padding-bottom: 3px;
+	animation: gradient_f 20s ease-in infinite;
 }
-#tags button.focused {
+#workspaces button.empty {
+	color: @muted-color;
+	font-weight: normal;
+}
+#workspaces button.active {
 	/*background: linear-gradient(alpha(@color9, 0.5) 0%, alpha(@color9, 0.4) 25%, alpha(@color9, 0.3) 75%, alpha(@color9, 0.2) 100%);*/
-	background: linear-gradient(alpha(@color9, 0.4) 0%, alpha(@color9, 0.4) 10%, alpha(@color9, 0.3) 11%, alpha(@color9, 0.3) 89%, alpha(@color9, 0.15) 90%, alpha(@color9, 0.15) 100%);
+	background: linear-gradient(shade(@color9, 0.6) 0%, shade(@color9, 0.6) 10%, shade(@color9, 0.5) 11%, shade(@color9, 0.5) 89%, shade(@color9, 0.35) 90%, shade(@color9, 0.35) 100%);
 	font-weight: bold;
 	transition: none;
 }
-#tags button.output.focused {
+#workspaces button.current_output.active {
 	color: alpha(@background, 0.8);
 	/*
 	border-top: 1px solid shade(@color5, 1.3);
@@ -144,13 +147,13 @@ tooltip label {
 	background: linear-gradient(shade(@color5, 1.1) 0%, shade(@color5, 1.1) 10%, shade(@color5, 0.9) 11%, shade(@color5, 0.9) 89%, shade(@color5, 0.65) 90%, shade(@color5, 0.65) 100%);
 	transition: none;
 }
-#tags button.focused:hover {
+#workspaces button.focused:hover {
 	color: darker(@color3);
 	transition-duration: .25s;
 }
-#tags.primary button {
+#workspaces.primary button {
 	min-width: 60px;
 }
-#tags.secondary button {
+#workspaces.secondary button {
 	min-width: 60px;
 }

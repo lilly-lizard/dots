@@ -11,9 +11,10 @@ export WORDCHARS="*?_-.[]~&;\!#$%^(){}<>"
 # default programs
 export VISUAL=nvim
 export EDITOR=nvim
-export TERMINAL=alacritty
+export TERMINAL=kitty
 export BROWSER=firefox
 export GRIM_DEFAULT_DIR=/home/david/Pictures/Screenshots
+export TERM=xterm-kitty
 
 # config locations
 export XDG_CONFIG_HOME=$HOME/.config

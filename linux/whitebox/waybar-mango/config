@@ -4,7 +4,7 @@
 	"output": "DP-1",
 	"position": "bottom",
 	"modules-left": [
-		"dwl/tags#primary",
+		"mango/workspaces#primary",
 		"custom/r-arr-1","custom/r-arr-2","custom/r-arr-3","custom/r-arr-4"
 	],
 	"modules-center": [
@@ -17,26 +17,17 @@
 		"tray", "network", "pulseaudio", "custom/ddc_brightness_primary", "clock#calendar", "clock#time", "custom/power"
 	],
 
-	"dwl/tags#primary": {
+	"mango/workspaces#primary": {
 		"num-tags": 8,
 		"on-scroll-up": "mmsg -d viewtoright,0",
 		"on-scroll-down": "mmsg -d viewtoleft,0",
-		"tag-labels": ["1", "2", "3", "4", "5", "6", "", "󰹛"],
-	},
-	"ext/workspaces#primary": {
-		"on-scroll-up": "mmsg -d viewtoright,0",
-		"on-scroll-down": "mmsg -d viewtoleft,0",
-		"persistent-workspaces": {
-			"1": [],
-			"2": [],
-			"3": [],
-			"4": [],
-			"5": [],
-			"6": [],
-			"7": [],
-			"8": [],
+		"format": "{icon}",
+		"format-icons": {
+			"7": "",
+			"8": "󰹛",
 		},
-		"format-icons": ["1", "2", "3", "4", "5", "6", "", "󰹛"],
+		"on-click": "activate",
+		"on-click-right": "toggle",
 	},
 
 	"mpris": {
@@ -153,7 +144,7 @@
 	"output": "DP-2",
 	"position": "bottom",
 	"modules-left": [
-		"dwl/tags#secondary",
+		"mango/workspaces#secondary",
 		"custom/r-arr-1","custom/r-arr-2","custom/r-arr-3","custom/r-arr-4"
 	],
 	"modules-right": [
@@ -161,26 +152,18 @@
 		"network", "pulseaudio", "custom/ddc_brightness_secondary", "clock#time"
 	],
 	
-	"dwl/tags#secondary": {
+	"mango/workspaces#secondary": {
 		"num-tags": 8,
 		"on-scroll-up": "mmsg -d viewtoright,0",
 		"on-scroll-down": "mmsg -d viewtoleft,0",
-		"tag-labels": ["1", "2", "3", "4", "5", "", "", "󰝚"],
-	},
-	"ext/workspaces#secondary": {
-		"on-scroll-up": "mmsg -d viewtoright,0",
-		"on-scroll-down": "mmsg -d viewtoleft,0",
-		"persistent-workspaces": {
-			"1": [],
-			"2": [],
-			"3": [],
-			"4": [],
-			"5": [],
-			"6": [],
-			"7": [],
-			"8": [],
+		"format": "{icon}",
+		"format-icons": {
+			"6": "",
+			"7": "",
+			"8": "󰝚",
 		},
-		"format-icons": ["1", "2", "3", "4", "5", "6", "", "󰹛"],
+		"on-click": "activate",
+		"on-click-right": "toggle",
 	},
 
 	"network": {

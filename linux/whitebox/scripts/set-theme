@@ -49,7 +49,7 @@ elif [ "$THEME" = "bush" ]; then
 	# https://unsplash.com/photos/green-forest-with-fogs-gKYrC6ozs6A
 	#GTK_THEME="Desert-Teal-light-40"
 	#GTK_THEME="oomox-gruvbox-dark-soft"
-	GTK_THEME="Desert-Teal-Dark-40"
+	GTK_THEME="Skeuos-Violet-Dark"
 	#GTK_THEME="Skeuos-Violet-Dark"
 	#CURSOR_THEME="Oxygen-13-Green-Emerald"
 	CURSOR_THEME="Oxygen-19-Pink-Blossom"
@@ -57,7 +57,7 @@ elif [ "$THEME" = "bush" ]; then
 	#FOCUSED_COLOR=0xb46b18ff
 	FOCUSED_COLOR=0x60be19ff
 elif [ "$THEME" = "ice" ]; then
-	export BG_IMG=~/Pictures/bg/guillaume-bourdages-m8q2I_jPYzI-unsplash.jpg
+	export BG_IMG=~/Pictures/bg/aero-aqua.png
 	#export BG_IMG=~/Pictures/bg/snow.jpg
 	GTK_THEME="Ice"
 	ICON_THEME="Obsidian-Teal"
@@ -96,23 +96,12 @@ else
 	export BG_IMG=~/Pictures/bg/david-troeger-iLeIDlfNgpo-unsplash.jpg
 	GTK_THEME="Desert-Teal-Dark-40"
 	GTK_THEME="Skeuos-Violet-Dark"
+	CURSOR_THEME="Oxygen-11-Blue-Teal"
 	ln -fs ~/.config/theme-colors/dark.css ~/.config/waybar/theme-colors.css
 	FOCUSED_COLOR=0x007755ff
 fi
 
 wal -nest -i $BG_IMG
-
-if pgrep -x "river" > /dev/null; then
-	riverctl border-color-focused $FOCUSED_COLOR
-	riverctl border-color-unfocused $UNFOCUSED_COLOR
-fi
-
-if pgrep -x "mango" > /dev/null; then
-	sed -i "/focuscolor/c\focuscolor=$FOCUSED_COLOR" ~/.config/mango/config.conf
-	sed -i "/bordercolor/c\bordercolor=$UNFOCUSED_COLOR" ~/.config/mango/config.conf
-	mmsg -d reload_config
-fi
-
 killall swaybg
 ln -snf $BG_IMG ~/.config/theme/bg-img
 swaybg -m fill -i ~/.config/theme/bg-img > /tmp/swaybg.tmp 2>&1 &
@@ -145,3 +134,15 @@ else
 fi
 
 gsettings set org.gnome.desktop.interface font-name "$FONT_NAME"
+
+if pgrep -x "river" > /dev/null; then
+	riverctl border-color-focused $FOCUSED_COLOR
+	riverctl border-color-unfocused $UNFOCUSED_COLOR
+fi
+
+if pgrep -x "mango" > /dev/null; then
+	sed -i "/focuscolor/c\focuscolor=$FOCUSED_COLOR" ~/.config/mango/config.conf
+	sed -i "/bordercolor/c\bordercolor=$UNFOCUSED_COLOR" ~/.config/mango/config.conf
+	mmsg -d reload_config
+fi
+
